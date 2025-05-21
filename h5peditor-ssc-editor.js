@@ -68,7 +68,7 @@ H5PEditor.SingleChoiceSetTextualEditor = (function ($) {
             // Add question & answers to list
             list.addItem({
               question: question,
-              answers: answers
+              answers: answers.map((answer) => `<p>${answer}</p>`)
             });
 
             // Start new question
